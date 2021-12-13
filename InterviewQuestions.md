@@ -1,0 +1,10 @@
+'Target:
+	1.Given an array contain[1,0,1,0,0]  sort the array
+	2.two sum given an array[] and n find 2 
+	3.Given an file count the repeated character 
+	4.what is executor Service?
+	5.What is the difference between get and post
+	6.Explain the architecture for Below scenario
+	7.Given an website search the item based on the word display 10 same list for choice 
+	8.Print tree path for nodes
+	9.Naukari.com wesite design '
