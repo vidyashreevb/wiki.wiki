@@ -7,4 +7,7 @@
 	6.Explain the architecture for Below scenario
 	7.Given an website search the item based on the word display 10 same list for choice 
 	8.Print tree path for nodes
-	9.Naukari.com wesite design 
+	9.Naukari.com website design 
+
+# Informatica
+   count the no of meeting room required. 
