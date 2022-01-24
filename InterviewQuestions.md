@@ -11,3 +11,12 @@
 
 # Informatica
    count the no of meeting room required. 
+
+# Oracle
+    Difference between hashMap and cuncurrentHashMap
+    coding on nearest of twosum
+    final,finally,finalize()
+    internal working of hashmap
+# Amazon
+    Balanced paranthisis
+    
