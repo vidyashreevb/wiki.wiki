@@ -19,4 +19,14 @@
     internal working of hashmap
 # Amazon
     Balanced paranthisis
+# niki
+    linkedlist find kth element.
+    balanced parenthis
+#informatica
+    overloading and overriding
+    difference between arrayList and List
+    find duplicate element in array.
+    how hashmap works internally.
+    static keyword
+    project explaination
     
