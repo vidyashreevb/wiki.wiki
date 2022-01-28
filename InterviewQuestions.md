@@ -29,4 +29,11 @@
     how hashmap works internally.
     static keyword
     project explaination
-    
+# Oracle 2nd time 
+    1.sum of two numbers in a given array(sorted)
+    2.Sort gives array which contains 0s and 1s
+    3.difference between comparable and comparator
+    4.static key word
+    5.interface,abstract,concrete class
+    6.singleton design pattern
+    7.output of the some code related to static
